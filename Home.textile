@@ -1,0 +1,21 @@
+ Welcome to My Project.
+After a large-scale natural disaster, social media platforms like
+Twitter, Facebook etc are flooded with thousands of disaster related
+information messages. Such messages are posted by the users of
+the social media platform who are either eyewitnesses of the
+disaster events or have some knowledge about the disaster.
+Collecting such disaster related situational information messages
+from the social media data is really helpful for the disaster
+management authority to take the action to mitigate the postdisaster situation. 
+However, as the number of social media
+messages are considerably huge, exploiting such messages for
+accumulating the needful information messages is not possible
+manually. Thus, an automatic procedure is needed. Again, merely collecting the
+disaster related information messages are not efficient enough to
+convey a piece of actionable and factual information. In fact, the
+government disaster management authority accumulates the overall
+casualty information of a disaster utilizing a form having a predesignated format. Thus, we require to extract the consequential
+nuggets of information which can help the purpose of filling the form.
+In this work, we propose a methodology to fill up such a pre-specified
+form of government disaster management authority from the social
+media data, here we consider only the twitter data.
